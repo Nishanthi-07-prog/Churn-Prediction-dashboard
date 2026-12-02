@@ -23,9 +23,9 @@ Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,
 
 ## Screenshots
 ![Overview](Churn%20Project%20image%201.png)
-![Key Influencers](churn%20Project%20image%202.png)
-![Key Influencers 2](churn%20Project%20image%203.png)
-![High Risk](churn%20project%20image%208.png)
+![Key Influencers](Churn%20Peoject%20image%202.png)
+![Key Influencers 2](Churn%20Project%20iamge%203.png)
+![High Risk](Churn%20project%20image%208.png)
 ## Files
 - `model.py` – model code
 - `churn_scored.csv` – data with predictions
