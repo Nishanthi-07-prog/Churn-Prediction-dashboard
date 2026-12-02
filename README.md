@@ -1,1 +1,32 @@
-# Churn-Prediction-dashboard
+# Customer Churn Prediction Dashboard
+
+A machine learning and Power BI project that predicts which telecom customers are likely to leave, and why.
+
+## Tools
+Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,043 customers)
+
+## What I did
+1. Cleaned the data and trained a logistic regression model in Python (5-fold cross-validation).
+2. Scored every customer with a churn probability and a risk level (Low / Medium / High).
+3. Built a 3-page Power BI dashboard.
+
+## Dashboard pages
+- **Overview:** total customers, churn rate (26.54%), churn by contract type and by tenure
+- **Why customers leave:** Power BI Key Influencers
+- **High-risk list:** customers most likely to leave, so a team can contact them first
+
+## Key findings
+- About 1 in 4 customers churn (26.54%).
+- Month-to-month customers are about 6x more likely to churn.
+- Electronic check payment (2.65x) and fiber optic internet (2.09x) also raise churn.
+- Churn falls as tenure increases.
+
+## Screenshots
+![Overview](Churn%20Project%20image%201.png)
+![Key Influencers](churn%20Project%20image%202.png)
+![Key Influencers 2](churn%20Project%20image%203.png)
+![High Risk](churn%20project%20image%208.png)
+## Files
+- `model.py` – model code
+- `churn_scored.csv` – data with predictions
+- `Churn Dashboard.pbix` – Power BI file
