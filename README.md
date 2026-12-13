@@ -14,12 +14,16 @@ Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,
 - **Overview:** total customers, churn rate (26.54%), churn by contract type and by tenure
 - **Why customers leave:** Power BI Key Influencers
 - **High-risk list:** customers most likely to leave, so a team can contact them first
+- - **Revenue at Risk:** monthly revenue, revenue lost, high-risk customers still active and the money they represent
+- **Revenue Insights:** revenue lost by contract, average bill of customers who left vs stayed, churn rate by payment method
 
 ## Key findings
 - About 1 in 4 customers churn (26.54%).
 - Month-to-month customers are about 6x more likely to churn.
 - Electronic check payment (2.65x) and fiber optic internet (2.09x) also raise churn.
 - Churn falls as tenure increases.
+- - Customers who churned pay about $74 a month against $61 for those who stayed.
+- 99 high-risk customers still active represent about $8.5K of monthly revenue.
 
 ## Screenshots
 ![Overview](Churn%20Project%20image%201.png)
