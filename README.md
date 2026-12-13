@@ -3,7 +3,7 @@
 A machine learning and Power BI project that predicts which telecom customers are likely to leave, and why.
 
 ## Tools
-Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,043 customers)
+Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,043 customers),Power Query (data transformation)
 
 ## What I did
 1. Cleaned the data and trained a logistic regression model in Python (5-fold cross-validation).
@@ -24,6 +24,7 @@ Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,
 - Churn falls as tenure increases.
 - - Customers who churned pay about $74 a month against $61 for those who stayed.
 - 99 high-risk customers still active represent about $8.5K of monthly revenue.
+- Churn is highest among new customers and falls steadily with tenure.
 
 ## Screenshots
 ![Overview](Churn%20Project%20image%201.png)
