@@ -3,28 +3,40 @@
 A machine learning and Power BI project that predicts which telecom customers are likely to leave, and why.
 
 ## Tools
-Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,043 customers),Power Query (data transformation)
+Python (pandas, scikit-learn), Power BI, DAX, Power Query (data transformation), Kaggle Telco Customer Churn dataset (7,043 customers)
 
 ## What I did
 1. Cleaned the data and trained a logistic regression model in Python (5-fold cross-validation).
 2. Scored every customer with a churn probability and a risk level (Low / Medium / High).
-3. Built a 3-page Power BI dashboard.
+3. Used Power Query to create a Tenure Group column.
+4. Wrote DAX measures for churn rate, revenue lost and revenue at risk.
+5. Built a 5-page Power BI dashboard.
+
+## Data lineage
+```mermaid
+flowchart TD
+  A["churn.csv - raw Kaggle data"] --> B["model.py - clean and score"]
+  B --> C["churn_scored.csv - adds probability and risk"]
+  C --> D["Power Query - adds Tenure Group"]
+  D --> E["Power BI model - DAX measures"]
+  E --> F["Dashboard"]
+```
 
 ## Dashboard pages
 - **Overview:** total customers, churn rate (26.54%), churn by contract type and by tenure
 - **Why customers leave:** Power BI Key Influencers
 - **High-risk list:** customers most likely to leave, so a team can contact them first
-- - **Revenue at Risk:** monthly revenue, revenue lost, high-risk customers still active and the money they represent
+- **Revenue at Risk:** monthly revenue, revenue lost, high-risk customers still active and the money they represent
 - **Revenue Insights:** revenue lost by contract, average bill of customers who left vs stayed, churn rate by payment method
 
 ## Key findings
 - About 1 in 4 customers churn (26.54%).
-- Month-to-month customers are about 6x more likely to churn.
-- Electronic check payment (2.65x) and fiber optic internet (2.09x) also raise churn.
-- Churn falls as tenure increases.
-- - Customers who churned pay about $74 a month against $61 for those who stayed.
+- Month-to-month customers churn at 42.7%, against 11.3% for one-year and 2.8% for two-year contracts.
+- Electronic check payment and fiber optic internet are also linked to higher churn.
+- Churn is highest among new customers and falls steadily as tenure increases.
+- Customers who left account for $139K of $456K monthly revenue (30.5%).
+- Customers who churned pay about $74 a month against $61 for those who stayed.
 - 99 high-risk customers still active represent about $8.5K of monthly revenue.
-- Churn is highest among new customers and falls steadily with tenure.
 
 ## Screenshots
 ![Overview](Churn%20Project%20image%201.png)
@@ -35,6 +47,7 @@ Python (pandas, scikit-learn), Power BI, Kaggle Telco Customer Churn dataset (7,
 ![Key Influencers 5](churn%20project%20image%206.png)
 ![Key Influencers 6](Churn%20project%20image%207.png)
 ![High Risk Customers](Churn%20project%20image%208.png)
+
 ## Files
 - `model.py` – model code
 - `churn_scored.csv` – data with predictions
