@@ -11,13 +11,13 @@ Python (pandas, scikit-learn), Power BI, DAX, Power Query (data transformation),
 3. Used Power Query to create a Tenure Group column.
 4. Wrote DAX measures for churn rate, revenue lost and revenue at risk.
 5. Built a 5-page Power BI dashboard.
-
+6. Designed a star schema in Power BI: one fact table (Churn) and three dimension tables (Contract, Payment Method, Internet Service).
 ## Data lineage
 ```mermaid
 flowchart TD
   A["churn.csv - raw Kaggle data"] --> B["model.py - clean and score"]
   B --> C["churn_scored.csv - adds probability and risk"]
-  C --> D["Power Query - adds Tenure Group"]
+  C --> D["Power Query - adds Tenure Group, builds dimensions"]
   D --> E["Power BI model - DAX measures"]
   E --> F["Dashboard"]
 ```
@@ -50,7 +50,8 @@ flowchart TD
 ![Revenue at Risk](image%209.png)
 ![Revenue Insights](churn%20pro%20image%2011.png)
 ![Revenue Insights 2](churn%20pro%20image%2012.png)
-
+## Data model (star schema)
+![Star schema](star-schema.png)
 ## Files
 - `model.py` – model code
 - `churn_scored.csv` – data with predictions
