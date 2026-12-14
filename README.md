@@ -47,6 +47,9 @@ flowchart TD
 ![Key Influencers 5](churn%20project%20image%206.png)
 ![Key Influencers 6](Churn%20project%20image%207.png)
 ![High Risk Customers](Churn%20project%20image%208.png)
+![Revenue at Risk](image%209.png)
+![Revenue Insights](churn%20pro%20image%2011.png)
+![Revenue Insights 2](churn%20pro%20image%2012.png)
 
 ## Files
 - `model.py` – model code
